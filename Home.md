@@ -1,7 +1,7 @@
 # Overview
 - [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Basics)
 - [Getting started](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started/)
-- Architecture
+- Architecture(Backend, Frontend, Addons)
 
 # Team
 - Marc Bollmann, 875225, mabo0032@hs-kl.de
