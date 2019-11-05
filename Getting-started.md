@@ -10,7 +10,8 @@
 - Eventuell, sofern der letzte Schritt nicht funktioniert, noch 'nodemon' manuell über 'npm install -g nodemon' installieren
 
 ### Create Database
-```CREATE TABLE "Topics" (
+```postgresql
+CREATE TABLE "Topics" (
   "id" SERIAL PRIMARY KEY,
   "moderatorID" int,
   "topic" varchar,
