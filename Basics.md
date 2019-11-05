@@ -1,6 +1,4 @@
-# Frameworkbasierte UI-Entwicklung
-
-### Konzeptpapier für die Projektarbeit/Prüfungsleistung
+### Konzeptpapier für die Projektarbeit/Prüfungsleistung in Frameworkbasierte UI-Entwicklung
 
 ### Wintersemester 2019/2020
 
