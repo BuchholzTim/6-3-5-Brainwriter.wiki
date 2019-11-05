@@ -1,7 +1,7 @@
 ## Installation steps
 - Node (10.x.x) & Npm (6.x.x) installieren
-- Postgres installieren
-- In ../Programming/Frontend & ../Programming/Frontend jeweils `npm install` ausführen, um die spezifizierten node_modules aus der package.json zu installieren
+- Install Postgres
+- Execute `npm install` at ../Programming/Frontend and ../Programming/Frontend to install all node_modules from the package.json
 - Kopie von ../Programming/Frontend/.env.bkup machen und in `.env` umbennen und die Parameter richtig setzen
 - Kopie von ../Programming/Backend/.env.bkup machen und in `.env` umbennen und die Parameter richtig setzen
 - In Postgres eine Datenbank anlegen, wie in [CREATE DATABASE](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database) beschrieben
