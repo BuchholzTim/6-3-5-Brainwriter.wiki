@@ -1,5 +1,3 @@
-Welcome to the Frameworkbasierte-UI-Dev wiki!
-
 # Overview
 - [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Conceptpaper)
 - Getting started
