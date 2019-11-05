@@ -7,7 +7,7 @@
 - Create the Database in Postgres with the [CREATE DATABASE SCRIPT](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database-script)
 
 - Execute `npm start` in `../Programming/Frontend` and `../Programming/Backend` to execute the corresponding script in the `package.json`
-- If the last step doesn't work install `nodemon` manually via `npm install -g nodemon` installieren
+- If the last step doesn't work install `nodemon` manually via `npm install -g nodemon`
 
 ## Ressources
 ### Create Database Script
