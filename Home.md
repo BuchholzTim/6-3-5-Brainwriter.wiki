@@ -1,12 +1,12 @@
 Welcome to the Frameworkbasierte-UI-Dev wiki!
 
 # Overview
-- [Basic information](www.google.de)
+- [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Conceptpaper)
 - Getting started
 - Architecture
 
 # Team
-- Marc Bollmann, 875225, [mabo0032@hs-kl.de](mailto:mabo0032@hs-kl.de)
+- Marc Bollmann, 875225, mabo0032@hs-kl.de
 - Tim Buchholz, 874285, tibu0004@hs.kl.de
 - Rafael Geiser, 875182, rage0003@hs-kl.de
 - Julia Hartwich, 873485, juha0010@stud.hs-kl.de
