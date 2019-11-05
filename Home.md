@@ -1,6 +1,6 @@
 # Overview
 - [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Conceptpaper)
-- Getting started
+- [Getting started](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started/)
 - Architecture
 
 # Team
