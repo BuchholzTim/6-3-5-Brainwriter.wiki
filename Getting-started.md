@@ -1,15 +1,16 @@
 ## Installation steps
 - Node (10.x.x) & Npm (6.x.x) installieren
 - Install Postgres
-- Execute `npm install` at ../Programming/Frontend and ../Programming/Frontend to install all node_modules from the package.json
-- Kopie von ../Programming/Frontend/.env.bkup machen und in `.env` umbennen und die Parameter richtig setzen
-- Kopie von ../Programming/Backend/.env.bkup machen und in `.env` umbennen und die Parameter richtig setzen
-- In Postgres eine Datenbank anlegen, wie in [CREATE DATABASE](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database) beschrieben
+- Execute `npm install` at `../Programming/Frontend` and `../Programming/Frontend` to install all `node_modules` from the `package.json`
+- Make a copy of `../Programming/Frontend/.env.bkup and rename it to `.env` and set all parameters
+- Make a copy of ../Programming/Backend/.env.bkup and rename it to `.env` and set all parameters
+- Create a Database in Postgres see [CREATE DATABASE](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database) for a creating script
 
-- In ../Programming/Frontend && ../Programming/Backend jeweils `npm start` ausführen, um das korrespondierende Skript in der package.json zu starten
+- In `../Programming/Frontend` and `../Programming/Backend` jeweils `npm start` ausführen, um das korrespondierende Skript in der package.json zu starten
 - Eventuell, sofern der letzte Schritt nicht funktioniert, noch `nodemon` manuell über `npm install -g nodemon` installieren
 
-### Create Database
+## Ressources
+### Create Database Script
 ```sql
 CREATE TABLE "Topics" (
   "id" SERIAL PRIMARY KEY,
