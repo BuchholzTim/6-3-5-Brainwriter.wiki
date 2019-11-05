@@ -1,4 +1,4 @@
-# Installation steps
+## Installation steps
 - Node (10.x.x) & Npm (6.x.x) installieren
 - Postgres installieren
 - In ../Programming/Frontend & ../Programming/Frontend jeweils 'npm install' ausführen, um die spezifizierten node_modules aus der package.json zu installieren
