@@ -4,7 +4,7 @@
 - Execute `npm install` at `../Programming/Frontend` and `../Programming/Frontend` to install all `node_modules` from the `package.json`
 - Make a copy of `../Programming/Frontend/.env.bkup` and rename it to `.env` and set all parameters
 - Make a copy of `../Programming/Backend/.env.bkup` and rename it to `.env` and set all parameters
-- Create a Database in Postgres see [CREATE DATABASE](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database) for a creating script
+- Create the Database in Postgres with the [CREATE DATABASE SCRIPT](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database-script)
 
 - In `../Programming/Frontend` and `../Programming/Backend` jeweils `npm start` ausführen, um das korrespondierende Skript in der `package.json` zu starten
 - Eventuell, sofern der letzte Schritt nicht funktioniert, noch `nodemon` manuell über `npm install -g nodemon` installieren
