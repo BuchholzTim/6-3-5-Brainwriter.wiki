@@ -1,7 +1,14 @@
 Welcome to the Frameworkbasierte-UI-Dev wiki!
 
-# Basic information
-# Getting started
+# Overview
+- [Basic information](www.google.de)
+- Getting started
+- Architecture
 
-# Architecture
-
+# Team
+- Marc Bollmann, 875225, [mabo0032@hs-kl.de](mailto:mabo0032@hs-kl.de)
+- Tim Buchholz, 874285, tibu0004@hs.kl.de
+- Rafael Geiser, 875182, rage0003@hs-kl.de
+- Julia Hartwich, 873485, juha0010@stud.hs-kl.de
+- Fabian Kämmerer, 876564, faka0010@stud.hs-kl.de
+- Simon Nägele, 874078, sina0001@stud.hs-kl.de
