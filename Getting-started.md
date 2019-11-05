@@ -1,5 +1,5 @@
 ## Installation steps
-- Install Node (10.x.x) & Npm (6.x.x)
+- Install [Node (10.x.x)](https://nodejs.org/en/) & Npm (6.x.x)
 - Install Postgres
 - Execute `npm install` at `../Programming/Frontend` and `../Programming/Frontend` to install all `node_modules` from the `package.json`
 - Make a copy of `../Programming/Frontend/.env.bkup` and rename it to `.env` and set all parameters
