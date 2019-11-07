@@ -12,6 +12,8 @@ This however is not advised, as it installs `nodemon` globally for `node`. Theor
 
 
 ## Ressources
+### Database Entity-Relationship Diagram
+The [Entity-Relationship Diagram](https://dbdiagram.io/d/5dbf2d7aedf08a25543d7468) for our Database was created on [dbdiagram.io](dbdiagram.io).
 ### Create Database Script
 ```sql
 CREATE TABLE "Topics" (
