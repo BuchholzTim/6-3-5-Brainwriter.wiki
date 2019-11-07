@@ -1,5 +1,5 @@
 # Overview
-- [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Basics)
+- [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Basic-Information)
 - [Getting started](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started/)
 - [Prototyping](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Prototyping)
 - Architecture(Backend, Frontend, Addons)
