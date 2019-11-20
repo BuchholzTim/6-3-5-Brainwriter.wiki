@@ -10,6 +10,8 @@
 - If the last step doesn't work install `nodemon` manually via `npm install -g nodemon`.
 This however is not advised, as it installs `nodemon` globally for `node`. Theoretically `npm start` should execute just fine, as nodemon is listed as `devDependency`.
 
+### Frontend
+`npm install grommet grommet-icons styled-components --save`
 
 ## Ressources
 ### Database Entity-Relationship Diagram
