@@ -1,70 +1,64 @@
-## Installation steps
-- Install [Node (10.x.x)](https://nodejs.org/en/) & Npm (6.x.x) (see [Tutorial](https://www.guru99.com/download-install-node-js.html))
-- Install [Postgres](https://www.postgresql.org/download/)
-- Execute `npm install` at `../Programming/Frontend` and `../Programming/Backend` to install all `node_modules` from the `package.json`
-- Make a copy of `../Programming/Frontend/.env.bkup` and rename it to `.env` and set all parameters
-- Make a copy of `../Programming/Backend/.env.bkup` and rename it to `.env` and set all parameters
-- Create the Database in Postgres with the [CREATE DATABASE SCRIPT](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started#create-database-script)
+# Quick Start
 
-- Execute `npm start` in `../Programming/Frontend` and `../Programming/Backend` to execute the corresponding script in the `package.json`
-- If the last step doesn't work install `nodemon` manually via `npm install -g nodemon`.
-This however is not advised, as it installs `nodemon` globally for `node`. Theoretically `npm start` should execute just fine, as nodemon is listed as `devDependency`.
+### Requirements
 
-### Frontend
-`npm install grommet grommet-icons styled-components --save`
++ [Postgres 12](https://www.postgresql.org/) 
++ [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
 
-## Ressources
-### Database Entity-Relationship Diagram
-The [Entity-Relationship Diagram](https://dbdiagram.io/d/5dbf2d7aedf08a25543d7468) for our Database was created on [dbdiagram.io](dbdiagram.io).
-### Create Database Script
-```sql
-CREATE TABLE "Topics" (
-  "id" SERIAL PRIMARY KEY,
-  "moderatorID" int,
-  "topic" varchar,
-  "joinCode" varchar UNIQUE,
-  "createdAt" timestamp NOT NULL DEFAULT (now()),
-  "updatedAt" timestamp NOT NULL DEFAULT (now())
-);
+It may work with older Versions, but it was never tested with any other versions.
 
-CREATE TABLE "Rooms" (
-  "id" SERIAL PRIMARY KEY,
-  "topicID" int,
-  "createdAt" timestamp NOT NULL DEFAULT (now()),
-  "updatedAt" timestamp NOT NULL DEFAULT (now())
-);
+### How to Run
 
-CREATE TABLE "ChatMessages" (
-  "id" SERIAL PRIMARY KEY,
-  "authorID" int,
-  "roomID" int,
-  "content" varchar NOT NULL,
-  "column" int NOT NULL,
-  "row" int NOT NULL,
-  "createdAt" timestamp NOT NULL DEFAULT (now()),
-  "updatedAt" timestamp NOT NULL DEFAULT (now())
-);
++ Clone the Repo
 
-CREATE TABLE "Authors" (
-  "id" SERIAL PRIMARY KEY,
-  "name" varchar UNIQUE,
-  "createdAt" timestamp NOT NULL DEFAULT (now()),
-  "updatedAt" timestamp NOT NULL DEFAULT (now())
-);
+```shell
+git clone https://github.com/BuchholzTim/6-3-5-Brainwriter/
+```
 
-CREATE TABLE "Moderators" (
-  "id" SERIAL PRIMARY KEY,
-  "username" varchar UNIQUE,
-  "pwHash" varchar,
-  "createdAt" timestamp NOT NULL DEFAULT (now()),
-  "updatedAt" timestamp NOT NULL DEFAULT (now())
-);
++ Create the Postgres-DB with the provided Script [here](https://github.com/BuchholzTim/6-3-5-Brainwriter/blob/master/Doku/Tools/FUI.sql)
++ Install Node-Dependencies
 
-ALTER TABLE "Topics" ADD FOREIGN KEY ("moderatorID") REFERENCES "Moderators" ("id");
+```shell
+cd backend/
+npm install
+cd ../frontend/
+npm install
+```
 
-ALTER TABLE "Rooms" ADD FOREIGN KEY ("topicID") REFERENCES "Topics" ("id");
++ Edit Configuration-Files:
 
-ALTER TABLE "ChatMessages" ADD FOREIGN KEY ("authorID") REFERENCES "Authors" ("id");
+  + Backend:
+    Copy `.env.bkup` to `.env` in the same folder and change its contents to match your configuration
+  + Frontend:
+    Edit `src/config/config.js`-Contents to match your Configuration
+    <u>**Note**</u>: If you set `production=false`, then you will need the [Redux-Dev Extension](https://extension.remotedev.io/) for your Browser to run the frontend. 
 
-ALTER TABLE "ChatMessages" ADD FOREIGN KEY ("roomID") REFERENCES "Rooms" ("id");
++ Start Dev-Version:
+  Run `npm start` in the directories for backend and frontend in two separate Terminals
+
++ Optimized Production Build:
+
+  + Frontend:
+
+    Run  `npm react-script build` & `npx serve build -l PORT`, where PORT is the Port you want your Application to be run on
+
+  + Backend:
+
+    Run `npm start`
+
++ <u>**Note:**</u> In Linux you can use `screen` to run the project, without killing the process, when leaving the terminal
+
+
+```shell
+screen
+cd ./...../frontend
+npx serve build -l PORT
+
+ctrl+a, ctrl+d (to detach from screen)
+
+screen
+cd ./...../backend
+npm start
+
+ctrl+a, ctrl+d (to detach from screen)
 ```
