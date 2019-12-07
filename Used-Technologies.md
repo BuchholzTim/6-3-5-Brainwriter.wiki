@@ -1,0 +1,19 @@
+## Used Technologies
+
+### Backend:
+
++ [ExpressJS](https://expressjs.com/): A lightweight NodeJS Web-Framework, which makes it easy to setup Web-Servers
++ [Postgres](https://www.postgresql.org/): Lightweight Object-Relational Database
++ [Socket.io](socket.io): Library to setup sockets
++ [Sequelize](https://sequelize.org/): Promise-Based NodeJS ORM
+
+### Frontend:
+
++ [ReactJS]([https://reactjs.org](https://reactjs.org/)): Javascript Library, which make it easy to built interactive User Interfaces
++ [Grommet](https://v2.grommet.io): CSS Library
++ [Axios](https://github.com/axios/axios): Promise based HTTP client for the browser and node.js
++ [Redux](https://redux.js.org/): State Container, which makes it easier to handle states across multiple React-Components
+
+### Addditional Mentions:
+
++ [DB-Diagram](https://dbdiagram.io/): Free Tool to design ER-Diagrams
