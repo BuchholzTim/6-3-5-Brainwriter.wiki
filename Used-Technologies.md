@@ -1,5 +1,3 @@
-## Used Technologies
-
 ### Backend:
 
 + [ExpressJS](https://expressjs.com/): A lightweight NodeJS Web-Framework, which makes it easy to setup Web-Servers
