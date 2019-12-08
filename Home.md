@@ -1,9 +1,8 @@
 # Overview
-- [Basic information](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Basic-Information)
-- [Getting started](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started/)
+- [Konzeptpapier](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Konzeptpapier)
 - [Prototyping](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Prototyping)
+- [Getting started](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started/)
 - [Used Technologies](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Used-Technologies)
-- Architecture(Backend, Frontend, Addons)
 
 # Team
 - Marc Bollmann, 875225, mabo0032@hs-kl.de
