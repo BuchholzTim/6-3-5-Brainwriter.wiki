@@ -1,4 +1,3 @@
-## Konzeptpapier
 ### Projektarbeit/Prüfungsleistung in Frameworkbasierte UI-Entwicklung
 
 ### Wintersemester 2019/2020
@@ -15,34 +14,34 @@ Zur Unterstützung bei der Durchführung der Kreativmethode *6-3-5* soll eine We
 
 ##### Grundfunktionalität
 
-+ 6-3-5 Standardablauf muss absolvierbar sein
-  <img src="https://i.imgur.com/awLAvol.png" style="zoom: 50%;" />
-+ Synchrone Zeitgebung
-+ Zeilen rundenweise freigeben
-+ Thema/Überschrift
-+ Beitrittsmöglichkeit anbieten (Code, QR, URL, etc...)
-+ *Lesezeit* zwischen runden (~ 10 Sekunden)
-+ Moderator-Ansicht (Starten, Pausieren, Thema wählen, etc.)
-+ *Fertigansicht*
-  + Master:
-  + Client:
-+ PC (Firefox, Chrome)
+
+- [x] Synchrone Zeitgebung
+- [x] Zeilen sollen rundenweise freigegeben werden
+- [x] Thema/Überschrift muss jederzeit ersichtlich sein
+- [x] Beitrittsmöglichkeit anbieten (Code, QR, URL, etc...)
+- [x] *Lesezeit* zwischen runden (~ 10 Sekunden)
+- [x] Moderator-Ansicht (Starten, Pausieren, Thema wählen, etc.)
+- [x] Übersichts-Seite nach erfolgreichem Abschluss
+- [x] Zielplatform: Desktop-Browser
+- [x] 6-3-5 Standardablauf muss absolvierbar sein
+  <img src="https://i.imgur.com/awLAvol.png" style="zoom: 33%;" />
 
 ##### Zusatzfeatures
 
-+ Personalisierbarkeit der Parameter
-  + Zeit pro Iteration anpassbar
-  + Anzahl teilnehmender Personen
-  + Anzahl der Ideen 
-  + Lesezeit
-+ Mehrere Gruppen (pro Thema)
-+ Export der Ergebnisse (e.g. PDF)
-+ Voting System
-  + Top-Ideen
-+ Präsentation der Top-Idee (Voting System (in verschiedenen Richtungen: Tags: Teuerste, Beste, Einfachste,...)
-+ Historie über vergangene 6-3-5-Runden
-+ Multilingual
-+ Responsive Design 
+- [ ] Parameterkonfiguration
+  - [x] Zeit pro Runde
+  - [x] Anzahl teilnehmender Personen
+  - [ ] Anzahl Ideen pro Person
+  - [ ] Lesezeit pro Runde
+- [ ] Mehrere Kleingruppen pro Thema
+- [ ] Export der Übersichts-Seite
+- [ ] Voting System
+  - [ ] Präsentation der Ideen nach Ranking
+- [ ] Historie über vergangene 6-3-5 Runden
+  - [ ] Über Join-Code
+  - [ ] Über Historie in Account
+- [ ] Multilingual
+- [ ] Responsives Design
 
 #### Verwendete Technologie und Framework
 
