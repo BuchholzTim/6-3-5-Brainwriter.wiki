@@ -40,7 +40,7 @@ Zur Unterstützung bei der Durchführung der Kreativmethode *6-3-5* soll eine We
 - [ ] Historie über vergangene 6-3-5 Runden
   - [ ] Über Join-Code
   - [ ] Über Historie in Account
-- [ ] Multilingual
+- [x] Multilingual
 - [ ] Responsives Design
 
 #### Verwendete Technologie und Framework
