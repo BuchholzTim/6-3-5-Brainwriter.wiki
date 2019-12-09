@@ -10,7 +10,8 @@
 + [ReactJS](https://reactjs.org/): Javascript Library, which make it easy to built interactive User Interfaces
 + [Grommet](https://v2.grommet.io): CSS Library
 + [Axios](https://github.com/axios/axios): Promise based HTTP client for the browser and node.js
-+ [Redux](https://redux.js.org/): State Container, which makes it easier to handle states across multiple React-Components
++ [Redux](https://redux.js.org/): Global State Container
++ [i18next](https://www.i18next.com/): Internationalization-Framework
 
 ### Addditional Mentions:
 
