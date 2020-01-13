@@ -1,9 +1,9 @@
 # Overview
-- [Konzeptpapier](./Konzeptpapier.md)
-- [Prototyping](./Prototyping.md)
-- [Getting started](./Getting-started.md)
-- [Used Technologies](./Used-Technologies.md)
-- [Functionality](./Functionality.md)
+- [Konzeptpapier](../Konzeptpapier)
+- [Prototyping](../Prototyping)
+- [Getting started](../Getting-started)
+- [Used Technologies](../Used-Technologies)
+- [Functionality](../Functionality)
 
 # Team
 - Marc Bollmann, 875225, mabo0032@hs-kl.de
