@@ -2,17 +2,17 @@
 
 <img src="./images/scribbles/uebersicht.png" style="zoom: 25%;" />
 
-<img src="./images/scribbles/Beitreten.png" style="zoom:25%;" />
+<img src="./images/scribbles/beitreten.png" style="zoom:25%;" />
 
-<img src="./images/scribbles/Beitreten_Animation.png" style="zoom:25%;" />
+<img src="./images/scribbles/beitreten_animation.png" style="zoom:25%;" />
 
-<img src="./images/scribbles/Code_eingeben.png" style="zoom:25%;" />
+<img src="./images/scribbles/code_eingeben.png" style="zoom:25%;" />
 
-<img src="./images/scribbles/Landingpage.png" style="zoom:25%;" />
+<img src="./images/scribbles/landingpage.png" style="zoom:25%;" />
 
-<img src="./images/scribbles/Runde_erstellen.png" style="zoom:25%;" />
+<img src="./images/scribbles/runde_erstellen.png" style="zoom:25%;" />
 
-<img src="./images/scribbles/Runde_geoeffnet.png" style="zoom:25%;" />
+<img src="./images/scribbles/runde_geoeffnet.png" style="zoom:25%;" />
 
 <img src="./images/scribbles/runde_laeuft.png" style="zoom:25%;" />
 
