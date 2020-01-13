@@ -11,11 +11,7 @@ It may work with older Versions, but it was never tested with any other versions
 
 + Clone the Repo
 
-```shell
-git clone https://github.com/BuchholzTim/6-3-5-Brainwriter/
-```
-
-+ Create the Postgres-DB with the provided Script [here](https://github.com/BuchholzTim/6-3-5-Brainwriter/blob/master/Doku/Tools/FUI.sql)
++ Create the Postgres-DB with the provided Script [here](./resources/database.sql)
 + Install Node-Dependencies
 
 ```shell
