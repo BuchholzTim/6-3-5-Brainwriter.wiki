@@ -1,30 +1,30 @@
 # Scribble results
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/%C3%9Cbersicht.png)
+<img src="./images/scribbles/uebersicht.png" style="zoom: 25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Beitreten.jpeg)
+<img src="./images/scribbles/Beitreten.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Beitreten_Animation.jpeg)
+<img src="./images/scribbles/Beitreten_Animation.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Code_eingeben.jpeg)
+<img src="./images/scribbles/Code_eingeben.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Landingpage.jpeg)
+<img src="./images/scribbles/Landingpage.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Runde_erstellen.jpeg)
+<img src="./images/scribbles/Runde_erstellen.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Runde_ge%C3%B6ffnet.jpeg)
+<img src="./images/scribbles/Runde_geoeffnet.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Runde_l%C3%A4uft.jpeg)
+<img src="./images/scribbles/runde_laeuft.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Tabelle1.jpeg)
+<img src="./images/scribbles/tabelle_1.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Tabelle2.jpeg)
+<img src="./images/scribbles/tabelle_2.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Tabelle_fertig.jpeg)
+<img src="./images/scribbles/tabelle_fertig.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Tabelle_fertig.jpeg)
+<img src="./images/scribbles/tabelle_fertig.png" style="zoom:25%;" />
 
-![](https://raw.githubusercontent.com/BuchholzTim/6-3-5-Brainwriter/master/Doku/Alert.jpeg)
+<img src="./images/scribbles/alert.png" style="zoom:25%;" />
 
 # Wireframes
 

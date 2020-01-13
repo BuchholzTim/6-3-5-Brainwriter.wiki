@@ -24,7 +24,7 @@ Zur Unterstützung bei der Durchführung der Kreativmethode *6-3-5* soll eine We
 - [x] Übersichts-Seite nach erfolgreichem Abschluss
 - [x] Zielplatform: Desktop-Browser
 - [x] 6-3-5 Standardablauf muss absolvierbar sein
-  <img src="https://i.imgur.com/awLAvol.png" style="zoom: 33%;" />
+  <img src="./images/konzept_idee.png" style="zoom: 33%;" />
 
 ##### Zusatzfeatures
 

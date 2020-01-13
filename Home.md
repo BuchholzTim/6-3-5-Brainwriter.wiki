@@ -1,8 +1,9 @@
 # Overview
-- [Konzeptpapier](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Konzeptpapier)
-- [Prototyping](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Prototyping)
-- [Getting started](https://github.com/Lilinsane/Frameworkbasierte-UI-Dev/wiki/Getting-started/)
-- [Used Technologies](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Used-Technologies)
+- [Konzeptpapier](./Konzeptpapier.md)
+- [Prototyping](./Prototyping.md)
+- [Getting started](./Getting-started.md)
+- [Used Technologies](./Used-Technologies.md)
+- [Functionality](./Functionality.md)
 
 # Team
 - Marc Bollmann, 875225, mabo0032@hs-kl.de
