@@ -15,4 +15,5 @@
 
 ### Addditional Mentions:
 
-+ [DB-Diagram](https://dbdiagram.io/): Free Tool to design ER-Diagrams
++ [DB-Diagram](https://dbdiagram.io/): Free Tool to design ER-Diagrams for Databases
++ [Draw.io](https://draw.io/): Free Tool to design Diagrams
