@@ -40,7 +40,7 @@ npm install
 
   + Backend:
 
-    Run `npm start`
+    Run `npm run-script babel-node`
 
 + <u>**Note:**</u> In Linux you can use `screen` to run the project, without killing the process, when leaving the terminal
 
