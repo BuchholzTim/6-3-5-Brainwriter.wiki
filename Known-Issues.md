@@ -1,0 +1,12 @@
+# Known Issues
+
+## Connection Refused
+
+You may have run into the following issue:
+* Database, Backend & Frontend are running without issues
+* Website is accessible and functional to the point of creating/joining a game
+* Console-Output reveals the error "Connection refused"
+
+**Possible Fix:** in `frontend/src/config/config.js` change `backend-ip` from `localhost:` to the actual IP of your server.
+
+We are working on integrating a .env-Solution to the frontend like in the backend. But currently this causes issues, which we could not resolve.
