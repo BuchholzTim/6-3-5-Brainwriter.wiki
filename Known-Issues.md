@@ -1,5 +1,3 @@
-# Known Issues
-
 ## Connection Refused
 
 You may have run into the following issue:
