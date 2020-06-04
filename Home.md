@@ -9,6 +9,7 @@
 - Marc Bollmann
 - Tim Buchholz
 - Rafael Geiser
+- Armin Beckmann
 - Julia Hartwich
 - Simon Nägele
 - Fabian Kämmerer
