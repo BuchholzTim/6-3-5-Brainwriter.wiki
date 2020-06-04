@@ -12,6 +12,7 @@
 - Rafael Geiser
 - Armin Beckmann
 
+**Formerly Devs**
 - Julia Hartwich
 - Simon Nägele
 - Fabian Kämmerer
