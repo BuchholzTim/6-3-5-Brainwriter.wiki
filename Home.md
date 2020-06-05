@@ -1,9 +1,17 @@
 # Overview
+
+#### Technical Stuff
+
+- [Setup Guide](./Getting-started)
+- [Functionality](./Functionality)
+- [Used Technologies](./Used-Technologies)
+- [Known Issues](./Known-Issues)
+- [Documentation](./Documentation)
+
+#### Misc.
+
 - [Konzeptpapier](./Konzeptpapier)
 - [Prototyping](./Prototyping)
-- [Getting started](./Getting-started)
-- [Used Technologies](./Used-Technologies)
-- [Functionality](./Functionality)
 
 # Team
 **Active Devs**

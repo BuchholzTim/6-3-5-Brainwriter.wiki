@@ -4,12 +4,31 @@
 
 + [Postgres 12](https://www.postgresql.org/) 
 + [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
++ [Docker](https://www.docker.com/) for easy Setup
 
 It may work with older Versions, but it was never tested with any other versions.
 
 ### How to Run
 
-+ Clone the Repo
+#### Setup with Docker
+
++ Setup Docker on your machine and run these commands:
+	+ `cd docker/deploy`
+	+ `docker-compose build`
+	+ `docker-compose up -d`
+
+#### Setup with Docker (only Database)
+
+Setup Docker on your machine and run these commands:
+
++ `cd docker/development`
++ `docker-compose up -d`
+
+This will only setup the needed database and expose it on port`5432`.
+
+It may be beneficial if you want to run Front- and Backend directly from your terminal without going through the hassle of setting up postgres.
+
+#### Setup without Docker
 
 + Create the Postgres-DB with the provided Script [here](./resources/database.sql)
 + Install Node-Dependencies
@@ -26,8 +45,9 @@ npm install
   + Backend:
     Copy `.env.bkup` to `.env` in the same folder and change its contents to match your configuration
   + Frontend:
-    Edit `src/config/config.js`-Contents to match your Configuration
-    <u>**Note**</u>: If you set `production=false`, then you will need the [Redux-Dev Extension](https://extension.remotedev.io/) for your Browser to run the frontend. 
+    Edit `.env.development` & `.env.production` to match your Configuration
+    + `.env.development` is used, when the app is started via `npm start`
+    + `.env.production` is used, when the app is built using `npm run-script build`
 
 + Start Dev-Version:
   Run `npm start` in the directories for backend and frontend in two separate Terminals
@@ -36,7 +56,7 @@ npm install
 
   + Frontend:
 
-    Run  `npm react-script build` & `npx serve build -l PORT`, where PORT is the Port you want your Application to be run on
+    Run  `npm run-script build` & `npx serve build -l PORT`, where PORT is the Port you want your Application to be run on
 
   + Backend:
 

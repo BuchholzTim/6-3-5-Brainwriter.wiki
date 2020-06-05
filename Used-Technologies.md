@@ -15,5 +15,6 @@
 
 ### Addditional Mentions:
 
-+ [DB-Diagram](https://dbdiagram.io/): Free Tool to design ER-Diagrams for Databases
-+ [Draw.io](https://draw.io/): Free Tool to design Diagrams
++ [DB-Diagram](https://dbdiagram.io/): Tool to design ER-Diagrams for Databases
++ [DB-docs](dbdocs.io): Online Documentation for Databases, based on DBML
++ [Draw.io](https://draw.io/): Tool to design Diagrams

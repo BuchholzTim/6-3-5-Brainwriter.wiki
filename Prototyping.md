@@ -25,8 +25,3 @@
 <img src="./images/scribbles/tabelle_fertig.png" style="zoom:25%;" />
 
 <img src="./images/scribbles/alert.png" style="zoom:25%;" />
-
-# Wireframes
-
-Link to XD-Prototyp: https://xd.adobe.com/view/d3bd070e-4b15-4022-5218-c346a0fe433d-a58c/ 
-
