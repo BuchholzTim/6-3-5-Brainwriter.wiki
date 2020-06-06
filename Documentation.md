@@ -30,7 +30,7 @@ CORS_WHITELIST=""
 + `DB_NAME`: Name of your Database. If you use our Docker-Image, this will be `brainwriter`
 + `DB_USERNAME`, `DB_PASSWORD`: Username & Password of the Database
 + `DB_DIALECT`: Dialect of the Database. In our configuration this is `postgres`.
-+ ``DB_PORT`: Port the Database is running on. `5432` is the default postgres-port.
++ `DB_PORT`: Port the Database is running on. `5432` is the default postgres-port.
 
 
 
