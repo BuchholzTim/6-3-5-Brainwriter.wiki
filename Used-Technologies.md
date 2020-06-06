@@ -4,6 +4,8 @@
 + [Postgres](https://www.postgresql.org/): Lightweight Object-Relational Database
 + [Socket.io](socket.io): Library to setup sockets
 + [Sequelize](https://sequelize.org/): Promise-Based NodeJS ORM
++ [Swagger](https://swagger.io/): API Documentation
+
 
 ### Frontend:
 
