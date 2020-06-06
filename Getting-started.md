@@ -49,6 +49,8 @@ npm install
     + `.env.development` is used, when the app is started via `npm start`
     + `.env.production` is used, when the app is built using `npm run-script build`
 
+  Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
+
 + Start Dev-Version:
   Run `npm start` in the directories for backend and frontend in two separate Terminals
 
