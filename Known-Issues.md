@@ -12,8 +12,10 @@ We are working on integrating a .env-Solution to the frontend like in the backen
 ## MacOS: No Xcode or CLT version detected
 
 If npm install in vscode on MacOS throws the following error `No Xcode or CLT version detected`
-´sudo rm -r -f /Library/Developer/CommandLineTools´
+
+
+`sudo rm -r -f /Library/Developer/CommandLineTools`
 
 `xcode-select --install`
 
-https://cleody.com/fix-no-xcode-or-clt-version-detected-when-running-npm-install/
+See https://cleody.com/fix-no-xcode-or-clt-version-detected-when-running-npm-install/
