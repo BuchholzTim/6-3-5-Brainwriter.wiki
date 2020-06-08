@@ -14,6 +14,7 @@ We are working on integrating a .env-Solution to the frontend like in the backen
 If npm install in vscode on MacOS throws the following error `No Xcode or CLT version detected`
 
 Solution:
+
 `sudo rm -r -f /Library/Developer/CommandLineTools`
 
 `xcode-select --install`
@@ -24,4 +25,5 @@ See https://cleody.com/fix-no-xcode-or-clt-version-detected-when-running-npm-ins
 If npm install in vscode on MacOS throws the following error `Error: Cannot find module 'nan'`
 
 Solution:
+
 `sudo npm -g i nan`
