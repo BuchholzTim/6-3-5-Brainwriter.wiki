@@ -9,7 +9,7 @@ You may have run into the following issue:
 
 We are working on integrating a .env-Solution to the frontend like in the backend. But currently this causes issues, which we could not resolve.
 
-## MacOS 
+## MacOS Installation Errors
 ### No Xcode or CLT version detected
 #### Backend
 If npm install in vscode on MacOS throws the following error `No Xcode or CLT version detected`
@@ -18,7 +18,7 @@ If npm install in vscode on MacOS throws the following error `No Xcode or CLT ve
 
 `xcode-select --install`
 
-### Frontend
+#### Frontend
 If npm install in vscode on MacOS throws the following error `Error: Cannot find module 'nan'`
 
 `sudo npm -g i nan`
