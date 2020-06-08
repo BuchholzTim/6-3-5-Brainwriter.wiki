@@ -18,10 +18,9 @@ If npm install in vscode on MacOS throws the following error `No Xcode or CLT ve
 
 `xcode-select --install`
 
+See https://cleody.com/fix-no-xcode-or-clt-version-detected-when-running-npm-install/
+
 #### Frontend
 If npm install in vscode on MacOS throws the following error `Error: Cannot find module 'nan'`
 
 `sudo npm -g i nan`
-
-
-See https://cleody.com/fix-no-xcode-or-clt-version-detected-when-running-npm-install/
