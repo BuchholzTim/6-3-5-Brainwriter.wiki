@@ -8,3 +8,5 @@ You may have run into the following issue:
 **Possible Fix:** in `frontend/src/config/config.js` change `backend-ip` from `localhost:` to the actual IP of your server.
 
 We are working on integrating a .env-Solution to the frontend like in the backend. But currently this causes issues, which we could not resolve.
+
+## MacOS: No Xcode or CLT version detected
