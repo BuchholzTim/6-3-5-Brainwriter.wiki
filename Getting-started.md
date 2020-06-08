@@ -52,7 +52,7 @@ npm install
   Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
 
 + Start Dev-Version:
-  Run `npm start` in the directories for backend and frontend in two separate Terminals
+  Run `npm start` in the directories for backend and frontend in two separate Terminals. When you get Errors with MacOS see this [Known-Issues](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Known-Issues)
 
 + Optimized Production Build:
 
