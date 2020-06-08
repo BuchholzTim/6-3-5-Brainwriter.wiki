@@ -50,6 +50,7 @@ CORS_WHITELIST=""
 REACT_APP_BACKEND_IP="http://localhost:"
 REACT_APP_BACKEND_PORT="3001"
 REACT_APP_PRODUCTION_BUILD=false
+REACT_APP_SAFARI=false
 ```
 
 + `REACT_APP_BACKEND_IP`: IP of your Backend-Server
@@ -57,3 +58,4 @@ REACT_APP_PRODUCTION_BUILD=false
 + `REACT_APP_PRODUCTION_BUILD`: 
   + If `true`: Redux-Dev Tools will be `disabled` and logging of some parameters in client console will be deactivated.
   + If `false`: Opposite of `true`. [Redux-Dev Tools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) will be needed to access the Frontend.
++ `REACT_APP_SAFARI`: Enables Support for Remote-Redux-Devtools, as a Workaround, because Safari does not natively support the Redux-Dev-Extension.
