@@ -5,6 +5,7 @@
 + [Socket.io](socket.io): Library to setup sockets
 + [Sequelize](https://sequelize.org/): Promise-Based NodeJS ORM
 + [Swagger](https://swagger.io/): API Documentation
++ [RemoteDev](http://remotedev.io/): Using Redux Remote Dev Tools for unsupported Browser like Safari
 
 
 ### Frontend:
