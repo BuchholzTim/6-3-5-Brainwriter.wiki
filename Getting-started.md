@@ -42,7 +42,7 @@ cd ../frontend/
 npm install
 npm start
 ```
-Swagger API Documentation is available under http://localhost:<BackendPort>/api-docs/
+Swagger API Documentation is available under http://localhost:\<BackendPort>\/api-docs/
 
 + Edit Configuration-Files:
 
