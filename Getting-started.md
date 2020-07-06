@@ -36,9 +36,14 @@ It may be beneficial if you want to run Front- and Backend directly from your te
 ```shell
 cd backend/
 npm install
+npm start
+
 cd ../frontend/
 npm install
+npm start
 ```
+
+Swagger will be available under http://localhost:<BackendPort>/api-docs/
 
 + Edit Configuration-Files:
 
