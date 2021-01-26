@@ -50,23 +50,23 @@ Swagger API Documentation is available under http://localhost:BackendPort/api-do
     Copy `.env.bkup` to `.env` in the same folder and change its contents to match your configuration
   + Frontend:
     Edit `.env.development` & `.env.production` to match your Configuration
-    + `.env.development` is used, when the app is started via `npm start`
-    + `.env.production` is used, when the app is built using `npm run-script build`
+    + `.env.development` is used, when the app is started via `yarn start`
+    + `.env.production` is used, when the app is built using `yarn build`
 
   Our [Documentation](./Documentation) explains every used parameter, if you have any questions regarding them.
 
 + Start Dev-Version:
-  Run `npm start` in the directories for backend and frontend in two separate Terminals. When you get Errors with MacOS see this [Known-Issues](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Known-Issues).
+  Run `yarn start` in the directories for backend and frontend in two separate Terminals. When you get Errors with MacOS see this [Known-Issues](https://github.com/BuchholzTim/6-3-5-Brainwriter/wiki/Known-Issues).
 
 + Optimized Production Build:
 
   + Frontend:
 
-    Run  `npm run-script build` & `npx serve build -l PORT`, where PORT is the Port you want your Application to be run on
+    Run  `yarn build` & `npx serve build -l PORT`, where PORT is the Port you want your Application to be run on
 
   + Backend:
 
-    Run `npm run-script babel-node`
+    Run `yarn babel-node`
 
 + <u>**Note:**</u> In Linux you can use `screen` to run the project, without killing the process, when leaving the terminal
 
@@ -80,7 +80,7 @@ ctrl+a, ctrl+d (to detach from screen)
 
 screen
 cd ./...../backend
-npm start
+yarn start
 
 ctrl+a, ctrl+d (to detach from screen)
 ```
