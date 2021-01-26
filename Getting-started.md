@@ -3,7 +3,7 @@
 ### Requirements
 
 + [Postgres 12](https://www.postgresql.org/) 
-+ [Node 12.xx + NPM 6.xx](https://nodejs.org/en/)
++ [Node 12.xx + Yarn](https://nodejs.org/en/)
 + [Docker](https://www.docker.com/) for easy Setup
 
 It may work with older Versions, but it was never tested with any other versions.
@@ -35,12 +35,12 @@ It may be beneficial if you want to run Front- and Backend directly from your te
 
 ```shell
 cd backend/
-npm install
-npm start
+yarn install
+yarn start
 
 cd ../frontend/
-npm install
-npm start
+yarn install
+yarn start
 ```
 Swagger API Documentation is available under http://localhost:BackendPort/api-docs/
 
